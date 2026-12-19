@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 1,
+  "sourceRepository": "Printerrenta/psi-notification-service",
+  "sourceCommit": "0fe01a2f6a34b998aa5ab743c2ed393c19ee9b62",
+  "sourceBranch": "main",
+  "history": "Independent public snapshots; no private Git history",
+  "files": [
+    {
+      "path": ".dockerignore",
+      "sha256": "468f4a2974ffcb75eb4e8d9a1c02ac254e208327e2751a8d2925a79db175f4fc"
+    },
+    {
+      "path": ".github/workflows/public-safety.yml",
+      "sha256": "b2496e36f4d1ef71234ffe5b349a9c449a8f45c575de594b23a41ddb3badebf7"
+    },
+    {
+      "path": ".github/workflows/verify.yml",
+      "sha256": "34532fe107d38fa797368a68380e5236e94bfee7d85e35320b3d7dd9ed9ea59e"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "d1982c33f2569ecce13df2be7755938cf07ca2b4ba385409d1aeda80da9794c4"
+    },
+    {
+      "path": ".mvn/wrapper/maven-wrapper.properties",
+      "sha256": "8f2a4438810348270d9d98f8d6d530541ddb7271e373db207e8ac381e0e35b62"
+    },
+    {
+      "path": "Dockerfile",
+      "sha256": "3853e20fc24fff825acd1611000a7d6f4f471d421c4d27d27985413f7247c144"
+    },
+    {
+      "path": "README.md",
+      "sha256": "275cec1a50ce841d908584211a7bb629f48f41cc048b5a95e2eaccb9334b3378"
+    },
+    {
+      "path": "mvnw",
+      "sha256": "cae96cef89ebea3531221f4ae17c23cf8edf67d00eae8306d4186ae1bbed4d02"
+    },
+    {
+      "path": "mvnw.cmd",
+      "sha256": "4a361e1374a3e5ad6d03e18e9adc0cf181ac5058ac6203b76f0ba3b456b56481"
+    },
+    {
+      "path": "package.json",
+      "sha256": "7d6c5fdc356373f5457af378f9c3ee478430e6b945b4eda958d16dd8acb823de"
+    },
+    {
+      "path": "pom.xml",
+      "sha256": "ba75a3b2346b30d62fc8539b9f87bc549cece1ca5733b4502ffe623a23968017"
+    },
+    {
+      "path": "scripts/build.mjs",
+      "sha256": "5a344ccaa4510752234842e191217a9e549c66b40f938096b79e82fb775c6980"
+    },
+    {
+      "path": "src/main/java/lt/printerrental/HelloController.java",
+      "sha256": "3eca0a6fd86300a4267aa80648b2e420a192a3db4f63a58c5591389c016810ec"
+    },
+    {
+      "path": "src/main/java/lt/printerrental/NotificationServiceApplication.java",
+      "sha256": "9f67fda8d7160cbb12af9dd95edc60fb2c12d2c370db297e253ff3608467bf3c"
+    },
+    {
+      "path": "src/main/java/lt/printerrental/auth/AppUser.java",
+      "sha256": "55a11a06cc6bffe0419053948110e8bfdcabbf2d76cb549e2d8846143fdd6ebb"
+    },
+    {
+      "path": "src/main/java/lt/printerrental/auth/CurrentUser.java",
+      "sha256": "b427512082ff59d531521e0e06f8ba01bec5d64cf90d6a880f0244d461dd26ff"
+    },
+    {
+      "path": "src/main/java/lt/printerrental/auth/HttpUserIdentityResolver.java",
+      "sha256": "d19d3a218fddb38c005e720ff9939da02387d4fa68ab2bd41405ed30b79f801b"
+    },
+    {
+      "path": "src/main/java/lt/printerrental/auth/InternalSecurityConfiguration.java",
+      "sha256": "bade876a3d11a54ea06ba95d9a06c12109be4c01c273130c135a81d8f164fc1d"
+    },
+    {
+      "path": "src/main/java/lt/printerrental/auth/NeonJwtDecoder.java",
+      "sha256": "e8d55122825f705f9803fee902b0452bd1560617b2f47249b227fbc2bb134919"
+    },
+    {
+      "path": "src/main/java/lt/printerrental/auth/RemoteJwksSigningKeyProvider.java",
+      "sha256": "f4c155fa7fbda5089ada856766e1cad7000b6e425d3171d47962b327dcf85bdc"
+    },
+    {
+      "path": "src/main/java/lt/printerrental/auth/SecurityConfiguration.java",
+      "sha256": "67beb0e5f52b4d2d8513e919470d5eb7e94b858935a920336b11d773f2f79018"
+    },
+    {
+      "path": "src/main/java/lt/printerrental/auth/SigningKeyProvider.java",
+      "sha256": "7cd2070eac244309dea3ffab1e5dd311b8831bc2dea10d92199b2ffb5e1690bb"
+    },
+    {
+      "path": "src/main/java/lt/printerrental/auth/SpringSecurityCurrentUser.java",
+      "sha256": "bea618a9e724a57ab1dcd9495721e5e71701aded66e69ff47a8ff9b37c1e0c37"
+    },
+    {
+      "path": "src/main/java/lt/printerrental/auth/UserIdentityResolver.java",
+      "sha256": "eb6db6f36a7e6c46d9afdf7e97c0944f6de05512e90c0c14881a48915f91276f"
+    },
+    {
+      "path": "src/main/java/lt/printerrental/auth/UserJwtAuthenticationConverter.java",
+      "sha256": "e2581abdd25e5d485c39e7ffebd1e03500328534ba95a21b2d5bbf1eaa1cf3ec"
+    },
+    {
+      "path": "src/main/java/lt/printerrental/auth/UserRole.java",
+      "sha256": "4585c570da0fecfd6ba62aea85d6c5884f0bfc0879a6a43eebf41ff0be36c80a"
+    },
+    {
+      "path": "src/main/java/lt/printerrental/configuration/RuntimeConfiguration.java",
+      "sha256": "7593d24e01b3c3ecb366de884c34e9c326cd28babd785b166a451b93c6dc74bf"
+    },
+    {
+      "path": "src/main/java/lt/printerrental/events/DomainEvent.java",
+      "sha256": "b875cfd2b30bfc630c2b161ceb02ad5f7b0915e3254ef40344f50c6f97b3d803"
+    },
+    {
+      "path": "src/main/java/lt/printerrental/health/HealthController.java",
+      "sha256": "b9ab9382d55136425181d2adc7895a21fc5e1bc2ca1016d5205857c86881d9e3"
+    },
+    {
+      "path": "src/main/java/lt/printerrental/neon/NeonEnvironmentPostProcessor.java",
+      "sha256": "8a78503c81d4eee8f2dd1f6dff2f15afa5e244d549f91e4b19cf32ee05633b7a"
+    },
+    {
+      "path": "src/main/java/lt/printerrental/notifications/JdbcNotificationRepository.java",
+      "sha256": "213d272afd28c6152aa5ac8f6d376379426f8333bc70763f4bea3fa382f9e617"
+    },
+    {
+      "path": "src/main/java/lt/printerrental/notifications/Notification.java",
+      "sha256": "42bf33f40d626b1cc11bc2f9a75e1a163ea2572d2705996301b72684c577db9d"
+    },
+    {
+      "path": "src/main/java/lt/printerrental/notifications/NotificationController.java",
+      "sha256": "afd4850daa7aad293f77a769b9f6465d116dff6c21ca1e93477e80631c45b4f9"
+    },
+    {
+      "path": "src/main/java/lt/printerrental/notifications/NotificationExceptionHandler.java",
+      "sha256": "b60acff9f3f8ddcbe3d06c68808b5fc08eb99ca6dff874204fe981d09102da08"
+    },
+    {
+      "path": "src/main/java/lt/printerrental/notifications/NotificationInbox.java",
+      "sha256": "4686a4921055b1ad9e9e0ceb96e797d658c509474421b2b883f8266fd44f4e0a"
+    },
+    {
+      "path": "src/main/java/lt/printerrental/notifications/NotificationNotFoundException.java",
+      "sha256": "2ce42ff294362c3f3c7f3150bb78d13520b70dc327596884f82211845b2b795a"
+    },
+    {
+      "path": "src/main/java/lt/printerrental/notifications/NotificationRepository.java",
+      "sha256": "d46ec6ac75dae964940b6ae8541e33162310a943dc681eb2f8c0e75fe0992b96"
+    },
+    {
+      "path": "src/main/java/lt/printerrental/notifications/NotificationService.java",
+      "sha256": "bc7a8e9927ad7c0ea139359fbf1a11e24369e4226faf5758bcfc5b61ec3e809d"
+    },
+    {
+      "path": "src/main/java/lt/printerrental/notifications/PubSubPushController.java",
+      "sha256": "6f1e57bda53cdb063b1142836a519e0d33101e5ed057f8ab63f9daa45bfcd4b2"
+    },
+    {
+      "path": "src/main/java/lt/printerrental/notifications/RentalEventConsumer.java",
+      "sha256": "6c35d551334430a8f60ba0d8aabca4fdc078e33e235f6f157dd16dc27fdee268"
+    },
+    {
+      "path": "src/main/java/lt/printerrental/transport/MetadataServiceCredentials.java",
+      "sha256": "e507b0a7723621be4823df56ae6caf20a573fa10eb2dc062aa68318561808b61"
+    },
+    {
+      "path": "src/main/java/lt/printerrental/transport/ServiceCredentials.java",
+      "sha256": "dfdfc67998564ef5d8d179320844fdc3496ea6d224959cc2b8e92714bd9658a2"
+    },
+    {
+      "path": "src/main/java/lt/printerrental/transport/ServiceHttpClient.java",
+      "sha256": "7b0d5c40ce9ae3d9da0067b50b86126b14d708dfa9857cd085255145eafee530"
+    },
+    {
+      "path": "src/main/java/lt/printerrental/transport/TransportExceptionHandler.java",
+      "sha256": "a4b936df90bdaacdb59233b8d4fe6e8218b13b6a31869baa90c6edab964c138e"
+    },
+    {
+      "path": "src/main/java/lt/printerrental/transport/UpstreamUnavailableException.java",
+      "sha256": "ae430832030b4f71fde5e83cf9e97a806b04a899c461c696db9d573a133f22bd"
+    },
+    {
+      "path": "src/main/resources/META-INF/spring.factories",
+      "sha256": "b74a889899c32837022ca14be20924987e6f7c198bf46a2cdb3abfbcf203e491"
+    },
+    {
+      "path": "src/main/resources/application.properties",
+      "sha256": "2b023b2418e66997718ae08501d28024f61e34b29659fc77b34a1a776ea48f7d"
+    },
+    {
+      "path": "src/main/resources/db/migration/V1__notifications.sql",
+      "sha256": "9483a5605dec0f48f92200e239ab77cc9595159ca972ff90b76289ab73ae7d6c"
+    },
+    {
+      "path": "src/main/resources/db/migration/V2__notification_reads.sql",
+      "sha256": "ce31f8e2675cbcc9b9a44a988d7cc8e19cadba71c39962e2d6dfd2e6d8ee5790"
+    },
+    {
+      "path": "src/test/java/lt/printerrental/architecture/ServiceArchitectureTest.java",
+      "sha256": "1a558bc1f29a555626662c545b83e948cae60ed48d88842dd4562b136ac5c5ff"
+    },
+    {
+      "path": "src/test/java/lt/printerrental/auth/HttpUserIdentityResolverTest.java",
+      "sha256": "a7023aa90e2796c2d94592ee4e32c9008755bcb4eb1e0939a4276414cc56b2cc"
+    },
+    {
+      "path": "src/test/java/lt/printerrental/auth/InternalSecurityConfigurationTest.java",
+      "sha256": "e60d746438588249125ddc2d2a6b14efde3f3a36ee2e18cd6102438c88f2fb75"
+    },
+    {
+      "path": "src/test/java/lt/printerrental/auth/NeonJwtDecoderTest.java",
+      "sha256": "fe99c63f8bb40ba30de2fc769dacabad342abb3046d0b242e0c02994f0703b2d"
+    },
+    {
+      "path": "src/test/java/lt/printerrental/auth/ServiceSecurityTest.java",
+      "sha256": "c287afef2968a7664d5944dce8d7391d0ac0aae72cebadd69579ab7cafeeab30"
+    },
+    {
+      "path": "src/test/java/lt/printerrental/auth/UserJwtAuthenticationConverterTest.java",
+      "sha256": "55ef3a03d014df1e7e9d124f57c7e8881634d4bf1c0dc7f088d5e2c83d70c8e3"
+    },
+    {
+      "path": "src/test/java/lt/printerrental/events/EventWireContractTest.java",
+      "sha256": "85a551d723c6c8db45f8e9b75676d50849539bf0af49d98439ae74239fb207c1"
+    },
+    {
+      "path": "src/test/java/lt/printerrental/neon/NeonEnvironmentPostProcessorTest.java",
+      "sha256": "cae352ed2a1ed1347e82baffb11ae3a07939c6980bdef663f64b499991da9ea8"
+    },
+    {
+      "path": "src/test/java/lt/printerrental/notifications/AccountingEventConsumerTest.java",
+      "sha256": "4469147fe8205d8cbcdbfb8e7fe0ff55d49033c3ca54709d7412d69291d67373"
+    },
+    {
+      "path": "src/test/java/lt/printerrental/notifications/NotificationIT.java",
+      "sha256": "f368f7ff67a09405d4d17b7dbf37e7dafa3f0c623f1887e01589224f90e0948a"
+    },
+    {
+      "path": "src/test/java/lt/printerrental/notifications/NotificationServiceTest.java",
+      "sha256": "5a545d723e35d9dd17d26647b1f6e8e0f19d8dcc23fe146c7cf41346e9ce09f4"
+    },
+    {
+      "path": "src/test/java/lt/printerrental/notifications/PubSubPushControllerTest.java",
+      "sha256": "6be045447a1ca58566083af0533f828e2bea249563e2e94644ae69ff15fec97a"
+    },
+    {
+      "path": "src/test/java/lt/printerrental/notifications/RentalEventConsumerTest.java",
+      "sha256": "72a2b0d9a7818088a68295957f29d270daa59be37332d2f8e1996f2527cbaba7"
+    },
+    {
+      "path": "src/test/java/lt/printerrental/notifications/RepairEventConsumerTest.java",
+      "sha256": "c00993ba244c51034b17f677d3b98f1f97201a310bca17cd625e027303274762"
+    },
+    {
+      "path": "src/test/java/lt/printerrental/notifications/RepairEventIT.java",
+      "sha256": "0f6e8846462ec2d1a6215b23c79c4249f53a623f946fd67cf3407dbfe3c0f56c"
+    },
+    {
+      "path": "src/test/java/lt/printerrental/transport/ServiceHttpClientTest.java",
+      "sha256": "778ee623fac18b3f39d97e42459e9a472521b2fb5755a65969e109eefc83e56d"
+    },
+    {
+      "path": "src/test/resources/contracts/repair-request-created-v1.json",
+      "sha256": "41fd7fe93f43486fbd88fe444c4f5e0d55d85e9344859ec922542fa23dabd57b"
+    }
+  ],
+  "byteIdenticalSourceFiles": [
+    ".dockerignore",
+    ".gitignore",
+    ".mvn/wrapper/maven-wrapper.properties",
+    "Dockerfile",
+    "mvnw",
+    "mvnw.cmd",
+    "package.json",
+    "pom.xml",
+    "scripts/build.mjs",
+    "src/main/java/lt/printerrental/HelloController.java",
+    "src/main/java/lt/printerrental/NotificationServiceApplication.java",
+    "src/main/java/lt/printerrental/auth/AppUser.java",
+    "src/main/java/lt/printerrental/auth/CurrentUser.java",
+    "src/main/java/lt/printerrental/auth/HttpUserIdentityResolver.java",
+    "src/main/java/lt/printerrental/auth/InternalSecurityConfiguration.java",
+    "src/main/java/lt/printerrental/auth/NeonJwtDecoder.java",
+    "src/main/java/lt/printerrental/auth/RemoteJwksSigningKeyProvider.java",
+    "src/main/java/lt/printerrental/auth/SecurityConfiguration.java",
+    "src/main/java/lt/printerrental/auth/SigningKeyProvider.java",
+    "src/main/java/lt/printerrental/auth/SpringSecurityCurrentUser.java",
+    "src/main/java/lt/printerrental/auth/UserIdentityResolver.java",
+    "src/main/java/lt/printerrental/auth/UserJwtAuthenticationConverter.java",
+    "src/main/java/lt/printerrental/auth/UserRole.java",
+    "src/main/java/lt/printerrental/configuration/RuntimeConfiguration.java",
+    "src/main/java/lt/printerrental/events/DomainEvent.java",
+    "src/main/java/lt/printerrental/health/HealthController.java",
+    "src/main/java/lt/printerrental/neon/NeonEnvironmentPostProcessor.java",
+    "src/main/java/lt/printerrental/notifications/JdbcNotificationRepository.java",
+    "src/main/java/lt/printerrental/notifications/Notification.java",
+    "src/main/java/lt/printerrental/notifications/NotificationController.java",
+    "src/main/java/lt/printerrental/notifications/NotificationExceptionHandler.java",
+    "src/main/java/lt/printerrental/notifications/NotificationInbox.java",
+    "src/main/java/lt/printerrental/notifications/NotificationNotFoundException.java",
+    "src/main/java/lt/printerrental/notifications/NotificationRepository.java",
+    "src/main/java/lt/printerrental/notifications/NotificationService.java",
+    "src/main/java/lt/printerrental/notifications/PubSubPushController.java",
+    "src/main/java/lt/printerrental/notifications/RentalEventConsumer.java",
+    "src/main/java/lt/printerrental/transport/MetadataServiceCredentials.java",
+    "src/main/java/lt/printerrental/transport/ServiceCredentials.java",
+    "src/main/java/lt/printerrental/transport/ServiceHttpClient.java",
+    "src/main/java/lt/printerrental/transport/TransportExceptionHandler.java",
+    "src/main/java/lt/printerrental/transport/UpstreamUnavailableException.java",
+    "src/main/resources/META-INF/spring.factories",
+    "src/main/resources/application.properties",
+    "src/main/resources/db/migration/V1__notifications.sql",
+    "src/main/resources/db/migration/V2__notification_reads.sql",
+    "src/test/java/lt/printerrental/architecture/ServiceArchitectureTest.java",
+    "src/test/java/lt/printerrental/auth/HttpUserIdentityResolverTest.java",
+    "src/test/java/lt/printerrental/auth/InternalSecurityConfigurationTest.java",
+    "src/test/java/lt/printerrental/auth/NeonJwtDecoderTest.java",
+    "src/test/java/lt/printerrental/auth/ServiceSecurityTest.java",
+    "src/test/java/lt/printerrental/auth/UserJwtAuthenticationConverterTest.java",
+    "src/test/java/lt/printerrental/events/EventWireContractTest.java",
+    "src/test/java/lt/printerrental/neon/NeonEnvironmentPostProcessorTest.java",
+    "src/test/java/lt/printerrental/notifications/AccountingEventConsumerTest.java",
+    "src/test/java/lt/printerrental/notifications/NotificationIT.java",
+    "src/test/java/lt/printerrental/notifications/NotificationServiceTest.java",
+    "src/test/java/lt/printerrental/notifications/PubSubPushControllerTest.java",
+    "src/test/java/lt/printerrental/notifications/RentalEventConsumerTest.java",
+    "src/test/java/lt/printerrental/notifications/RepairEventConsumerTest.java",
+    "src/test/java/lt/printerrental/notifications/RepairEventIT.java",
+    "src/test/java/lt/printerrental/transport/ServiceHttpClientTest.java",
+    "src/test/resources/contracts/repair-request-created-v1.json"
+  ],
+  "executableFiles": [
+    "mvnw"
+  ],
+  "omittedCategories": [
+    "production deployment settings",
+    "private release evidence",
+    "credentials",
+    "private Git history",
+    "publisher credentials and workflow"
+  ]
+}
