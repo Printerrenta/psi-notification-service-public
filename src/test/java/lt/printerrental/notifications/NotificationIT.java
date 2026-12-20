@@ -29,7 +29,7 @@ import org.testcontainers.junit.jupiter.*;
 @Testcontainers
 class NotificationIT {
   @Container
-  static final PostgreSQLContainer<?> POSTGRES = new PostgreSQLContainer<>("postgres:17-alpine");
+  static final PostgreSQLContainer<?> POSTGRES = new lt.printerrental.testing.TestPostgresContainer("postgres:17-alpine");
 
   @DynamicPropertySource
   static void db(DynamicPropertyRegistry p) {
@@ -78,6 +78,26 @@ class NotificationIT {
                 .with(user("alice").roles("CUSTOMER")))
         .andExpect(status().isOk())
         .andExpect(jsonPath("$.readAt").isNotEmpty());
+  }
+
+  @org.junit.jupiter.params.ParameterizedTest
+  @org.junit.jupiter.params.provider.ValueSource(strings={"SupplyRequested","SupplyCancelled","MaintenanceDue",
+      "SupplyApproved","SupplyRejected","SupplyDelivered"})
+  void careEventsHaveOneReceiptAndTheRightAudience(String type) throws Exception {
+    boolean customer = Set.of("SupplyApproved","SupplyRejected","SupplyDelivered").contains(type);
+    var event = new DomainEvent(UUID.randomUUID(),1,type,Instant.now(),UUID.randomUUID(),
+        customer ? "alice" : null,Map.of());
+    service.accept(event);
+    service.accept(event);
+    mvc.perform(get("/api/notifications").with(user("staff").roles("EMPLOYEE")))
+        .andExpect(jsonPath("$.totalElements").value(1))
+        .andExpect(jsonPath("$.content[0].type").value(type));
+    mvc.perform(get("/api/notifications").with(user("alice").roles("CUSTOMER")))
+        .andExpect(jsonPath("$.totalElements").value(customer ? 1 : 0));
+    mvc.perform(get("/api/notifications").with(user("bob").roles("CUSTOMER")))
+        .andExpect(jsonPath("$.totalElements").value(0));
+    mvc.perform(patch("/api/notifications/"+event.eventId()+"/read")
+        .with(user("alice").roles("CUSTOMER"))).andExpect(status().is(customer ? 200 : 403));
   }
 
   @Test

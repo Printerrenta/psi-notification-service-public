@@ -17,6 +17,12 @@ public class RentalEventConsumer {
           "ContractCompleted",
           "RepairRequestCreated",
           "RepairStatusChanged",
+          "SupplyRequested",
+          "SupplyApproved",
+          "SupplyRejected",
+          "SupplyDelivered",
+          "SupplyCancelled",
+          "MaintenanceDue",
           "ContractAccountingChanged",
           "MeterReadingAccepted",
           "MeterReadingNeedsReview",
@@ -42,6 +48,15 @@ public class RentalEventConsumer {
         || (event.type() == null || !TYPES.contains(event.type()))
         || (event.ownerSubject() != null && event.ownerSubject().length() > 255))
       throw new IllegalArgumentException("Unsupported rental event");
+    switch (event.type()) {
+      case "SupplyApproved", "SupplyRejected", "SupplyDelivered" -> {
+        if (event.ownerSubject()==null || event.ownerSubject().isBlank())
+          throw new IllegalArgumentException("Missing customer recipient");
+      }
+      case "SupplyRequested", "SupplyCancelled", "MaintenanceDue" -> {
+        if (event.ownerSubject()!=null) throw new IllegalArgumentException("Staff event only");
+      }
+    }
     if (!event.type().equals("ContractAccountingChanged")) repository.accept(event);
   }
 }

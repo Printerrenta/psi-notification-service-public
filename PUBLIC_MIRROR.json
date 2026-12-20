@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceRepository": "Printerrenta/psi-notification-service",
-  "sourceCommit": "868c94e96525e64c621affde279f402290918656",
+  "sourceCommit": "312cd5d6cc4589e5853f41c3f39cd5f5b0dce398",
   "sourceBranch": "main",
   "history": "Independent public snapshots; no private Git history",
   "files": [
@@ -163,7 +163,7 @@
     },
     {
       "path": "src/main/java/lt/printerrental/notifications/RentalEventConsumer.java",
-      "sha256": "6c35d551334430a8f60ba0d8aabca4fdc078e33e235f6f157dd16dc27fdee268"
+      "sha256": "21ed432ba3b9fe139ba5d25f982d3c85eed55ca70618273320effded87a35089"
     },
     {
       "path": "src/main/java/lt/printerrental/transport/MetadataServiceCredentials.java",
@@ -239,7 +239,7 @@
     },
     {
       "path": "src/test/java/lt/printerrental/notifications/NotificationIT.java",
-      "sha256": "f368f7ff67a09405d4d17b7dbf37e7dafa3f0c623f1887e01589224f90e0948a"
+      "sha256": "4ec2d38cef7ba2bc9b58da638ec8a3af3b8993ae2d39d9e4d8bc403861ea1d0f"
     },
     {
       "path": "src/test/java/lt/printerrental/notifications/NotificationServiceTest.java",
@@ -259,7 +259,11 @@
     },
     {
       "path": "src/test/java/lt/printerrental/notifications/RepairEventIT.java",
-      "sha256": "0f6e8846462ec2d1a6215b23c79c4249f53a623f946fd67cf3407dbfe3c0f56c"
+      "sha256": "7f3b454657f4aebf97d5d4bcb0e3a081a497a70d7659abbf351364ca91ebd13f"
+    },
+    {
+      "path": "src/test/java/lt/printerrental/testing/TestPostgresContainer.java",
+      "sha256": "8ac709c60c046c0b47d0ee231b685ecca6d0ad631b35c921dcc9d8f90690a4c5"
     },
     {
       "path": "src/test/java/lt/printerrental/transport/ServiceHttpClientTest.java",
@@ -332,6 +336,7 @@
     "src/test/java/lt/printerrental/notifications/RentalEventConsumerTest.java",
     "src/test/java/lt/printerrental/notifications/RepairEventConsumerTest.java",
     "src/test/java/lt/printerrental/notifications/RepairEventIT.java",
+    "src/test/java/lt/printerrental/testing/TestPostgresContainer.java",
     "src/test/java/lt/printerrental/transport/ServiceHttpClientTest.java",
     "src/test/resources/contracts/repair-request-created-v1.json"
   ],

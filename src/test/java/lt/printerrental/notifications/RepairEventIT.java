@@ -24,7 +24,7 @@ import org.testcontainers.junit.jupiter.*;
 @Testcontainers
 class RepairEventIT {
   @Container
-  static final PostgreSQLContainer<?> PG = new PostgreSQLContainer<>("postgres:17-alpine");
+  static final PostgreSQLContainer<?> PG = new lt.printerrental.testing.TestPostgresContainer("postgres:17-alpine");
 
   @DynamicPropertySource
   static void db(DynamicPropertyRegistry p) {
