@@ -100,6 +100,27 @@ class NotificationIT {
         .with(user("alice").roles("CUSTOMER"))).andExpect(status().is(customer ? 200 : 403));
   }
 
+  /** FR-16b: both monthly reminders reach only the owning customer's self-service list. */
+  @Test
+  void fr16bReadingRemindersAppearOnlyInOwnersSelfService() throws Exception {
+    var contract = UUID.randomUUID();
+    for (var day : List.of("2026-04-01T08:00:00Z", "2026-04-05T08:00:00Z")) {
+      var reminder = new DomainEvent(UUID.randomUUID(), 1, "MeterReadingReminder",
+          Instant.parse(day), contract, "alice",
+          Map.of("period", "2026-03", "asOf", "2026-03-31", "deadline", "2026-04-05"));
+      service.accept(reminder);
+      service.accept(reminder);
+    }
+    mvc.perform(get("/api/notifications").with(user("alice").roles("CUSTOMER")))
+        .andExpect(status().isOk())
+        .andExpect(jsonPath("$.totalElements").value(2))
+        .andExpect(jsonPath("$.content[0].type").value("MeterReadingReminder"))
+        .andExpect(jsonPath("$.content[0].aggregateId").value(contract.toString()))
+        .andExpect(jsonPath("$.content[0].readAt").isEmpty());
+    mvc.perform(get("/api/notifications").with(user("bob").roles("CUSTOMER")))
+        .andExpect(jsonPath("$.totalElements").value(0));
+  }
+
   @Test
   void unsupportedVersionIsRejectedWithoutWritingInbox() {
     assertThatThrownBy(

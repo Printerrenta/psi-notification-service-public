@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceRepository": "Printerrenta/psi-notification-service",
-  "sourceCommit": "312cd5d6cc4589e5853f41c3f39cd5f5b0dce398",
+  "sourceCommit": "7a3be3729b894bc085d409fc68bfb2d6b9edf795",
   "sourceBranch": "main",
   "history": "Independent public snapshots; no private Git history",
   "files": [
@@ -239,7 +239,7 @@
     },
     {
       "path": "src/test/java/lt/printerrental/notifications/NotificationIT.java",
-      "sha256": "4ec2d38cef7ba2bc9b58da638ec8a3af3b8993ae2d39d9e4d8bc403861ea1d0f"
+      "sha256": "91c2f475f654e25806916cbacf476607643a1b1622b5b2fc3b578aa546ea8e99"
     },
     {
       "path": "src/test/java/lt/printerrental/notifications/NotificationServiceTest.java",
